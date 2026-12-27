@@ -63,6 +63,8 @@ You need Python 3.12 or later; check with `python --version`, because an older d
 **1. Backend**
 
 ```bash
+git clone https://github.com/m4cherif/aviation-ai-copilot.git
+cd aviation-ai-copilot
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -e ".[dev]" -c constraints.txt
