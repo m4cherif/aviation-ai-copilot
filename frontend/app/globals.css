@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* Paper and ink of a control room: flight progress strips are blue for departures and buff for
+   arrivals. Here blue strips are executed tools and buff strips are evidence. */
+:root {
+  --paper: #f4f6f5;
+  --surface: #ffffff;
+  --ink: #12262c;
+  --ink-soft: #4c6068;
+  --line: #d5dddc;
+  --accent: #0b5c6b;
+  --accent-ink: #ffffff;
+  --strip-tool: #e1ecf4;
+  --strip-evidence: #f7eed8;
+  --good: #0f7a22;
+  --warn: #8a5a00;
+  --bad: #b3261e;
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+  --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1a1e;
+    --surface: #17252a;
+    --ink: #e6eeee;
+    --ink-soft: #a3b5b9;
+    --line: #2c3e44;
+    --accent: #6cc3d2;
+    --accent-ink: #0b1c21;
+    --strip-tool: #1c3442;
+    --strip-evidence: #3a3220;
+    --good: #58c56b;
+    --warn: #f0b84a;
+    --bad: #ff8b82;
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+    --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-tool: var(--strip-tool);
+  --color-evidence: var(--strip-evidence);
+  --color-good: var(--good);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --font-sans: "B612", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "B612 Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body { background: var(--paper); color: var(--ink); font-size: 0.9375rem; line-height: 1.6; }
+  h1, h2, h3 { font-weight: 700; line-height: 1.25; text-wrap: balance; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button:not(:disabled), summary, select { cursor: pointer; }
+  ::placeholder { color: var(--ink-soft); opacity: 1; }
+}
+
+@layer components {
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.25rem; padding: 0.25rem 0.8rem;
+    border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--ink);
+    font-size: 0.875rem;
+  }
+  .btn:hover:not(:disabled) { border-color: var(--accent); }
+  .btn:disabled { opacity: 0.55; }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .field {
+    min-height: 2.25rem; padding: 0.25rem 0.6rem; border: 1px solid var(--line); border-radius: 4px;
+    background: var(--surface); color: var(--ink); font-size: 0.875rem;
+  }
+  .markdown > * + * { margin-top: 0.7rem; }
+  .markdown ul { list-style: disc; padding-left: 1.2rem; }
+  .markdown ol { list-style: decimal; padding-left: 1.4rem; }
+  .markdown li + li { margin-top: 0.25rem; }
+  .markdown blockquote { border-left: 3px solid var(--line); padding-left: 0.9rem; color: var(--ink-soft); }
+  .markdown blockquote > * + * { margin-top: 0.6rem; }
+  .markdown code { font-family: var(--font-mono); font-size: 0.85em; }
+  .markdown table { display: block; overflow-x: auto; font-size: 0.85rem; border-collapse: collapse; }
+  .markdown th, .markdown td { border: 1px solid var(--line); padding: 0.25rem 0.55rem; text-align: left; }
+  .markdown .katex-display { overflow-x: auto; overflow-y: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+}

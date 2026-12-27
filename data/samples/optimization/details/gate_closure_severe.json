@@ -1,0 +1,490 @@
+{
+ "scenario_id": "gate_closure_severe",
+ "description": "Hub gates are closed from 07:00 UTC on day 1.",
+ "disruptions": [
+  {
+   "disruption_id": "G1",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G05"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G2",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G03"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G3",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G06"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G4",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G09"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G5",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G08"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G6",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G04"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  }
+ ],
+ "baseline_cost": {
+  "delay": 10.0,
+  "passenger_delay": 23.0,
+  "cancellation": 0.0,
+  "aircraft_reassignment": 0.0,
+  "gate_reassignment": 195.0,
+  "total": 228.0
+ },
+ "optimized_cost": {
+  "delay": 0.0,
+  "passenger_delay": 0.0,
+  "cancellation": 0.0,
+  "aircraft_reassignment": 0.0,
+  "gate_reassignment": 150.0,
+  "total": 150.0
+ },
+ "validation_rules": [
+  "completeness",
+  "cancelled_resources",
+  "cancellation_policy",
+  "flight_duration",
+  "earliest_departure",
+  "max_delay",
+  "horizon",
+  "rotation_consistency",
+  "aircraft_compatibility",
+  "aircraft_capacity",
+  "aircraft_overlap",
+  "aircraft_location",
+  "turnaround",
+  "aircraft_availability",
+  "gate_compatibility",
+  "gate_availability",
+  "gate_overlap"
+ ],
+ "recommendations": [
+  {
+   "category": "solver",
+   "title": "Schedule is proven optimal for this model",
+   "detail": "CP-SAT proved optimality in 0.94 s. The proof covers the modelled constraints and weights only.",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G05 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F018A",
+    "F018B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G03 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F031A",
+    "F043B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G06 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F019A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G09 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F049A",
+    "F044A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G08 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F022B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G04 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F039A",
+    "F017A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN198 uses G11 instead of G09",
+   "detail": "Gate time 02 Mar 06:35 UTC to 02 Mar 07:35 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G09 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F049A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN178 uses G10 instead of G04",
+   "detail": "Gate time 02 Mar 06:55 UTC to 02 Mar 07:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G04 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F039A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN136 uses G07 instead of G05",
+   "detail": "Gate time 02 Mar 07:30 UTC to 02 Mar 08:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G05 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F018A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN162 uses G10 instead of G03",
+   "detail": "Gate time 02 Mar 08:00 UTC to 02 Mar 08:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G03 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F031A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN187 uses G07 instead of G03",
+   "detail": "Gate time 02 Mar 12:35 UTC to 02 Mar 12:55 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G03 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F043B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN137 uses G07 instead of G05",
+   "detail": "Gate time 02 Mar 12:00 UTC to 02 Mar 12:20 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G05 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F018B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN134 uses G07 instead of G04",
+   "detail": "Gate time 02 Mar 10:00 UTC to 02 Mar 10:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G04 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F017A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN145 uses G12 instead of G08",
+   "detail": "Gate time 02 Mar 14:10 UTC to 02 Mar 14:30 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G08 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F022B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN138 uses G10 instead of G06",
+   "detail": "Gate time 02 Mar 12:20 UTC to 02 Mar 13:00 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G06 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F019A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN188 uses G07 instead of G09",
+   "detail": "Gate time 02 Mar 13:25 UTC to 02 Mar 14:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G09 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F044A"
+   ]
+  },
+  {
+   "category": "improvement",
+   "title": "Average departure delay: better than the baseline",
+   "detail": "Baseline 0.1 min, optimized 0 min (100.0% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Maximum departure delay: better than the baseline",
+   "detail": "Baseline 10 min, optimized 0 min (100.0% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Total delay: better than the baseline",
+   "detail": "Baseline 10 min, optimized 0 min (100.0% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Passenger-weighted delay: better than the baseline",
+   "detail": "Baseline 1,150 passenger-min, optimized 0 passenger-min (100.0% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Gate reassignments: better than the baseline",
+   "detail": "Baseline 13 flights, optimized 10 flights (23.1% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Operational cost: better than the baseline",
+   "detail": "Baseline 228 cost units, optimized 150 cost units (34.2% better).",
+   "reasons": [],
+   "flight_ids": []
+  }
+ ],
+ "changes": [
+  {
+   "flight_id": "F049A",
+   "route": "HUB-IST",
+   "passengers": 197,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-20",
+   "assigned_aircraft": "SYN-20",
+   "planned_gate": "G09",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F039A",
+   "route": "HUB-BOM",
+   "passengers": 193,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-14",
+   "assigned_aircraft": "SYN-14",
+   "planned_gate": "G04",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F018A",
+   "route": "HUB-RUH",
+   "passengers": 117,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G05",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F031A",
+   "route": "HUB-CAI",
+   "passengers": 139,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-11",
+   "assigned_aircraft": "SYN-11",
+   "planned_gate": "G03",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F043B",
+   "route": "AMM-HUB",
+   "passengers": 175,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-16",
+   "assigned_aircraft": "SYN-16",
+   "planned_gate": "G03",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F018B",
+   "route": "RUH-HUB",
+   "passengers": 157,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G05",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F017A",
+   "route": "HUB-DXB",
+   "passengers": 160,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-05",
+   "assigned_aircraft": "SYN-05",
+   "planned_gate": "G04",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F022B",
+   "route": "BOM-HUB",
+   "passengers": 139,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-08",
+   "planned_gate": "G08",
+   "assigned_gate": "G12"
+  },
+  {
+   "flight_id": "F019A",
+   "route": "HUB-KHI",
+   "passengers": 143,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G06",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F044A",
+   "route": "HUB-ATH",
+   "passengers": 151,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-16",
+   "assigned_aircraft": "SYN-16",
+   "planned_gate": "G09",
+   "assigned_gate": "G07"
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+[
+ {
+  "id": "ret-01",
+  "query": "What counts as an on-time flight?",
+  "relevant": [
+   "delay-terminology",
+   "operational-performance-indicators"
+  ]
+ },
+ {
+  "id": "ret-02",
+  "query": "What is block time?",
+  "relevant": [
+   "delay-terminology"
+  ]
+ },
+ {
+  "id": "ret-03",
+  "query": "Difference between a cancelled and a diverted flight",
+  "relevant": [
+   "delay-terminology"
+  ]
+ },
+ {
+  "id": "ret-04",
+  "query": "What does the National Aviation System category include?",
+  "relevant": [
+   "delay-causes"
+  ]
+ },
+ {
+  "id": "ret-05",
+  "query": "Who assigns the cause codes of a delay?",
+  "relevant": [
+   "delay-causes"
+  ]
+ },
+ {
+  "id": "ret-06",
+  "query": "Why are evening flights more often late than morning flights?",
+  "relevant": [
+   "delay-propagation"
+  ]
+ },
+ {
+  "id": "ret-07",
+  "query": "How do buffers absorb delays?",
+  "relevant": [
+   "delay-propagation"
+  ]
+ },
+ {
+  "id": "ret-08",
+  "query": "What does an operations control centre do?",
+  "relevant": [
+   "airline-operations-management"
+  ]
+ },
+ {
+  "id": "ret-09",
+  "query": "Steps from network planning to the day of operation",
+  "relevant": [
+   "airline-operations-management"
+  ]
+ },
+ {
+  "id": "ret-10",
+  "query": "Why is a round trip cancelled as a unit?",
+  "relevant": [
+   "aircraft-rotations",
+   "optimization-project-evaluation",
+   "optimization-project-model"
+  ]
+ },
+ {
+  "id": "ret-11",
+  "query": "When does an aircraft swap help?",
+  "relevant": [
+   "aircraft-rotations",
+   "disruption-recovery"
+  ]
+ },
+ {
+  "id": "ret-12",
+  "query": "What happens when a gate is closed?",
+  "relevant": [
+   "gate-allocation"
+  ]
+ },
+ {
+  "id": "ret-13",
+  "query": "Can two flights share a gate?",
+  "relevant": [
+   "gate-allocation"
+  ]
+ },
+ {
+  "id": "ret-14",
+  "query": "Actions available to recover from a disruption",
+  "relevant": [
+   "disruption-recovery",
+   "delay-propagation"
+  ]
+ },
+ {
+  "id": "ret-15",
+  "query": "Is it better to delay or cancel a flight?",
+  "relevant": [
+   "disruption-recovery"
+  ]
+ },
+ {
+  "id": "ret-16",
+  "query": "What is the completion factor?",
+  "relevant": [
+   "operational-performance-indicators"
+  ]
+ },
+ {
+  "id": "ret-17",
+  "query": "Can an airline look more punctual by cancelling flights?",
+  "relevant": [
+   "operational-performance-indicators",
+   "optimization-project-evaluation"
+  ]
+ },
+ {
+  "id": "ret-18",
+  "query": "What is data leakage in delay prediction?",
+  "relevant": [
+   "predictive-analytics"
+  ]
+ },
+ {
+  "id": "ret-19",
+  "query": "How should a delay prediction model be evaluated?",
+  "relevant": [
+   "predictive-analytics"
+  ]
+ },
+ {
+  "id": "ret-20",
+  "query": "What does an optimization model recommend compared with a forecast?",
+  "relevant": [
+   "prescriptive-analytics"
+  ]
+ },
+ {
+  "id": "ret-21",
+  "query": "What is a no-overlap constraint?",
+  "relevant": [
+   "constraint-programming"
+  ]
+ },
+ {
+  "id": "ret-22",
+  "query": "Hard versus soft constraints",
+  "relevant": [
+   "constraint-programming"
+  ]
+ },
+ {
+  "id": "ret-23",
+  "query": "Does a solver hint guarantee a better solution?",
+  "relevant": [
+   "cp-sat-solver",
+   "optimization-project-model"
+  ]
+ },
+ {
+  "id": "ret-24",
+  "query": "Why does CP-SAT need integer coefficients?",
+  "relevant": [
+   "cp-sat-solver",
+   "optimization-project-model"
+  ]
+ },
+ {
+  "id": "ret-25",
+  "query": "How is the optimality gap calculated?",
+  "relevant": [
+   "solver-status-and-optimality",
+   "optimization-project-model"
+  ]
+ },
+ {
+  "id": "ret-26",
+  "query": "Are cost units real money?",
+  "relevant": [
+   "interpreting-optimization-results"
+  ]
+ },
+ {
+  "id": "ret-27",
+  "query": "Which rules are missing in simplified recovery models?",
+  "relevant": [
+   "simplified-model-limitations"
+  ]
+ },
+ {
+  "id": "ret-28",
+  "query": "Why are small samples unreliable?",
+  "relevant": [
+   "data-and-evidence-quality"
+  ]
+ }
+]

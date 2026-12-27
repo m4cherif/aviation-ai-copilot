@@ -1,0 +1,3001 @@
+{
+ "scenario_id": "combined_severe",
+ "description": "Aircraft unavailability, gate closures and incoming delays occur together.",
+ "disruptions": [
+  {
+   "disruption_id": "A1",
+   "type": "aircraft_unavailable",
+   "resource_ids": [
+    "SYN-08"
+   ],
+   "window": {
+    "start": 360,
+    "end": 1260
+   },
+   "minutes": null,
+   "constraint": "Aircraft cannot fly or be prepared for departure"
+  },
+  {
+   "disruption_id": "A2",
+   "type": "aircraft_unavailable",
+   "resource_ids": [
+    "SYN-14"
+   ],
+   "window": {
+    "start": 360,
+    "end": 1260
+   },
+   "minutes": null,
+   "constraint": "Aircraft cannot fly or be prepared for departure"
+  },
+  {
+   "disruption_id": "A3",
+   "type": "aircraft_unavailable",
+   "resource_ids": [
+    "SYN-09"
+   ],
+   "window": {
+    "start": 360,
+    "end": 1260
+   },
+   "minutes": null,
+   "constraint": "Aircraft cannot fly or be prepared for departure"
+  },
+  {
+   "disruption_id": "A4",
+   "type": "aircraft_unavailable",
+   "resource_ids": [
+    "SYN-03"
+   ],
+   "window": {
+    "start": 360,
+    "end": 1260
+   },
+   "minutes": null,
+   "constraint": "Aircraft cannot fly or be prepared for departure"
+  },
+  {
+   "disruption_id": "G1",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G05"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G2",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G03"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G3",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G06"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G4",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G09"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G5",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G08"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "G6",
+   "type": "gate_closure",
+   "resource_ids": [
+    "G04"
+   ],
+   "window": {
+    "start": 420,
+    "end": 900
+   },
+   "minutes": null,
+   "constraint": "No arrival or departure handling at the gate"
+  },
+  {
+   "disruption_id": "D1",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F015A"
+   ],
+   "window": null,
+   "minutes": 105,
+   "constraint": "Cannot depart before scheduled time + 105 min"
+  },
+  {
+   "disruption_id": "D2",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F045A"
+   ],
+   "window": null,
+   "minutes": 95,
+   "constraint": "Cannot depart before scheduled time + 95 min"
+  },
+  {
+   "disruption_id": "D3",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F001A"
+   ],
+   "window": null,
+   "minutes": 95,
+   "constraint": "Cannot depart before scheduled time + 95 min"
+  },
+  {
+   "disruption_id": "D4",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F037B"
+   ],
+   "window": null,
+   "minutes": 90,
+   "constraint": "Cannot depart before scheduled time + 90 min"
+  },
+  {
+   "disruption_id": "D5",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F012B"
+   ],
+   "window": null,
+   "minutes": 140,
+   "constraint": "Cannot depart before scheduled time + 140 min"
+  },
+  {
+   "disruption_id": "D6",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F018B"
+   ],
+   "window": null,
+   "minutes": 115,
+   "constraint": "Cannot depart before scheduled time + 115 min"
+  },
+  {
+   "disruption_id": "D7",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F025B"
+   ],
+   "window": null,
+   "minutes": 120,
+   "constraint": "Cannot depart before scheduled time + 120 min"
+  },
+  {
+   "disruption_id": "D8",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F039B"
+   ],
+   "window": null,
+   "minutes": 125,
+   "constraint": "Cannot depart before scheduled time + 125 min"
+  },
+  {
+   "disruption_id": "D9",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F017B"
+   ],
+   "window": null,
+   "minutes": 85,
+   "constraint": "Cannot depart before scheduled time + 85 min"
+  },
+  {
+   "disruption_id": "D10",
+   "type": "flight_delay",
+   "resource_ids": [
+    "F019B"
+   ],
+   "window": null,
+   "minutes": 105,
+   "constraint": "Cannot depart before scheduled time + 105 min"
+  }
+ ],
+ "baseline_cost": {
+  "delay": 4140.0,
+  "passenger_delay": 12809.9,
+  "cancellation": 25472.0,
+  "aircraft_reassignment": 1500.0,
+  "gate_reassignment": 435.0,
+  "total": 44356.9
+ },
+ "optimized_cost": {
+  "delay": 4310.0,
+  "passenger_delay": 11627.1,
+  "cancellation": 12136.0,
+  "aircraft_reassignment": 1380.0,
+  "gate_reassignment": 330.0,
+  "total": 29783.1
+ },
+ "validation_rules": [
+  "completeness",
+  "cancelled_resources",
+  "cancellation_policy",
+  "flight_duration",
+  "earliest_departure",
+  "max_delay",
+  "horizon",
+  "rotation_consistency",
+  "aircraft_compatibility",
+  "aircraft_capacity",
+  "aircraft_overlap",
+  "aircraft_location",
+  "turnaround",
+  "aircraft_availability",
+  "gate_compatibility",
+  "gate_availability",
+  "gate_overlap"
+ ],
+ "recommendations": [
+  {
+   "category": "solver",
+   "title": "Schedule is feasible, not proven optimal",
+   "detail": "CP-SAT stopped after 60.10 s with a remaining gap of 44.73%. A cheaper schedule may exist.",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "disruption",
+   "title": "Aircraft SYN-08 unavailable",
+   "detail": "Aircraft cannot fly or be prepared for departure from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC. 6 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F022A",
+    "F022B",
+    "F023A",
+    "F023B",
+    "F024A",
+    "F024B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Aircraft SYN-14 unavailable",
+   "detail": "Aircraft cannot fly or be prepared for departure from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC. 4 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F039A",
+    "F039B",
+    "F040A",
+    "F040B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Aircraft SYN-09 unavailable",
+   "detail": "Aircraft cannot fly or be prepared for departure from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC. 6 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F025A",
+    "F025B",
+    "F026A",
+    "F026B",
+    "F027A",
+    "F027B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Aircraft SYN-03 unavailable",
+   "detail": "Aircraft cannot fly or be prepared for departure from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC. 4 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F010A",
+    "F010B",
+    "F011A",
+    "F011B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G05 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F018A",
+    "F018B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G03 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F031A",
+    "F043B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G06 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F019A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G09 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F049A",
+    "F044A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G08 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F022B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "Gate G04 closed",
+   "detail": "No arrival or departure handling at the gate from 02 Mar 07:00 UTC to 02 Mar 15:00 UTC. 2 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F039A",
+    "F017A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN131 delayed by 105 min",
+   "detail": "Cannot depart before scheduled time + 105 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F015A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN191 delayed by 95 min",
+   "detail": "Cannot depart before scheduled time + 95 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F045A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN103 delayed by 95 min",
+   "detail": "Cannot depart before scheduled time + 95 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F001A"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN175 delayed by 90 min",
+   "detail": "Cannot depart before scheduled time + 90 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F037B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN125 delayed by 140 min",
+   "detail": "Cannot depart before scheduled time + 140 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F012B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN137 delayed by 115 min",
+   "detail": "Cannot depart before scheduled time + 115 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F018B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN151 delayed by 120 min",
+   "detail": "Cannot depart before scheduled time + 120 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F025B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN179 delayed by 125 min",
+   "detail": "Cannot depart before scheduled time + 125 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F039B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN135 delayed by 85 min",
+   "detail": "Cannot depart before scheduled time + 85 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F017B"
+   ]
+  },
+  {
+   "category": "disruption",
+   "title": "SYN139 delayed by 105 min",
+   "detail": "Cannot depart before scheduled time + 105 min. 1 scheduled flight(s) directly affected.",
+   "reasons": [],
+   "flight_ids": [
+    "F019B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R037 moves from SYN-13 to SYN-18",
+   "detail": "2 leg(s) via BOM; the replacement seats 300 for a peak demand of 205.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-13 operates R043 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-13 operates R044 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F037A",
+    "F037B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R016 moves from SYN-05 to SYN-06",
+   "detail": "2 leg(s) via RUH; the replacement seats 180 for a peak demand of 130.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-05 operates R015 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-05 operates R028 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F016A",
+    "F016B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R010 moves from SYN-03 to SYN-04",
+   "detail": "2 leg(s) via RUH; the replacement seats 120 for a peak demand of 108.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-03 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F010A",
+    "F010B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R043 moves from SYN-16 to SYN-13",
+   "detail": "2 leg(s) via AMM; the replacement seats 220 for a peak demand of 175.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-16 operates R022 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F043A",
+    "F043B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R022 moves from SYN-08 to SYN-16",
+   "detail": "2 leg(s) via BOM; the replacement seats 220 for a peak demand of 156.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-08 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F022A",
+    "F022B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R002 moves from SYN-01 to SYN-02",
+   "detail": "2 leg(s) via RUH; the replacement seats 120 for a peak demand of 107.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-01 operates R001 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-01 operates R006 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F002A",
+    "F002B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R025 moves from SYN-09 to SYN-10",
+   "detail": "2 leg(s) via CAI; the replacement seats 180 for a peak demand of 151.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-09 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F025A",
+    "F025B"
+   ]
+  },
+  {
+   "category": "cancellation",
+   "title": "R047 is cancelled",
+   "detail": "2 leg(s) and 449 booked passengers are not carried. The rotation is cancelled as a unit to keep the aircraft position consistent.",
+   "reasons": [
+    {
+     "code": "compatible_fleet",
+     "evidence": "observed",
+     "text": "4 of 20 aircraft meet its type, range and seat requirements."
+    },
+    {
+     "code": "no_aircraft_gap",
+     "evidence": "observed",
+     "text": "With the other assignments fixed, no compatible aircraft has a gap within the 240 min delay limit."
+    }
+   ],
+   "flight_ids": [
+    "F047A",
+    "F047B"
+   ]
+  },
+  {
+   "category": "cancellation",
+   "title": "R034 is cancelled",
+   "detail": "2 leg(s) and 318 booked passengers are not carried. The rotation is cancelled as a unit to keep the aircraft position consistent.",
+   "reasons": [
+    {
+     "code": "compatible_fleet",
+     "evidence": "observed",
+     "text": "9 of 20 aircraft meet its type, range and seat requirements."
+    },
+    {
+     "code": "no_aircraft_gap",
+     "evidence": "observed",
+     "text": "With the other assignments fixed, no compatible aircraft has a gap within the 240 min delay limit."
+    }
+   ],
+   "flight_ids": [
+    "F034A",
+    "F034B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R039 moves from SYN-14 to SYN-12",
+   "detail": "2 leg(s) via BOM; the replacement seats 220 for a peak demand of 193.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-14 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F039A",
+    "F039B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R006 moves from SYN-02 to SYN-01",
+   "detail": "2 leg(s) via RUH; the replacement seats 120 for a peak demand of 94.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-02 operates R002 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-02 operates R011 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F006A",
+    "F006B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R028 moves from SYN-10 to SYN-05",
+   "detail": "2 leg(s) via CAI; the replacement seats 180 for a peak demand of 148.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-10 operates R025 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F028A",
+    "F028B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R011 moves from SYN-03 to SYN-02",
+   "detail": "2 leg(s) via RUH; the replacement seats 120 for a peak demand of 82.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-03 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F011A",
+    "F011B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R017 moves from SYN-05 to SYN-07",
+   "detail": "2 leg(s) via DXB; the replacement seats 180 for a peak demand of 160.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-05 operates R028 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-05 operates R038 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F017A",
+    "F017B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R019 moves from SYN-06 to SYN-18",
+   "detail": "2 leg(s) via KHI; the replacement seats 300 for a peak demand of 143.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-06 operates R023 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F019A",
+    "F019B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R044 moves from SYN-16 to SYN-13",
+   "detail": "2 leg(s) via ATH; the replacement seats 220 for a peak demand of 198.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-16 operates R022 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-16 operates R021 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F044A",
+    "F044B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R021 moves from SYN-07 to SYN-16",
+   "detail": "2 leg(s) via AMM; the replacement seats 220 for a peak demand of 172.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-07 operates R017 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-07 operates R042 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F021A",
+    "F021B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R038 moves from SYN-13 to SYN-05",
+   "detail": "2 leg(s) via CAI; the replacement seats 180 for a peak demand of 176.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-13 operates R044 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F038A",
+    "F038B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R023 moves from SYN-08 to SYN-06",
+   "detail": "2 leg(s) via DXB; the replacement seats 180 for a peak demand of 168.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-08 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F023A",
+    "F023B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R026 moves from SYN-09 to SYN-15",
+   "detail": "2 leg(s) via DXB; the replacement seats 220 for a peak demand of 142.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-09 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F026A",
+    "F026B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R040 moves from SYN-14 to SYN-19",
+   "detail": "2 leg(s) via NBO; the replacement seats 300 for a peak demand of 200.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-14 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    }
+   ],
+   "flight_ids": [
+    "F040A",
+    "F040B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R042 moves from SYN-15 to SYN-07",
+   "detail": "2 leg(s) via CAI; the replacement seats 180 for a peak demand of 174.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-15 operates R026 during this rotation in the recovered schedule."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-15 operates R024 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F042A",
+    "F042B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R024 moves from SYN-08 to SYN-15",
+   "detail": "2 leg(s) via RUH; the replacement seats 220 for a peak demand of 165.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-08 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-08 operates R027 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F024A",
+    "F024B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R027 moves from SYN-09 to SYN-08",
+   "detail": "2 leg(s) via CAI; the replacement seats 180 for a peak demand of 148.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_unavailable",
+     "evidence": "observed",
+     "text": "SYN-09 is unavailable from 02 Mar 06:00 UTC to 02 Mar 21:00 UTC, which overlaps the published rotation."
+    },
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-09 operates R009 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F027A",
+    "F027B"
+   ]
+  },
+  {
+   "category": "aircraft",
+   "title": "R009 moves from SYN-02 to SYN-09",
+   "detail": "2 leg(s) via DXB; the replacement seats 180 for a peak demand of 109.",
+   "reasons": [
+    {
+     "code": "planned_aircraft_busy",
+     "evidence": "observed",
+     "text": "SYN-02 operates R008 during this rotation in the recovered schedule."
+    }
+   ],
+   "flight_ids": [
+    "F009A",
+    "F009B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN131 departs 105 min late",
+   "detail": "RUH-HUB moves from 02 Mar 03:00 UTC to 02 Mar 04:45 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 105 min."
+    }
+   ],
+   "flight_ids": [
+    "F015A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN131 uses G03 instead of G02",
+   "detail": "Gate time 02 Mar 06:15 UTC to 02 Mar 06:35 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is occupied by F002A."
+    },
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is occupied by F025A."
+    }
+   ],
+   "flight_ids": [
+    "F015A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN191 departs 95 min late",
+   "detail": "SIN-HUB moves from 02 Mar 03:15 UTC to 02 Mar 04:50 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 95 min."
+    }
+   ],
+   "flight_ids": [
+    "F045A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN103 departs 95 min late",
+   "detail": "BAH-HUB moves from 02 Mar 04:15 UTC to 02 Mar 05:50 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 95 min."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is released by F020A then."
+    }
+   ],
+   "flight_ids": [
+    "F001A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN186 uses G09 instead of G07",
+   "detail": "Gate time 02 Mar 05:30 UTC to 02 Mar 06:15 UTC.",
+   "reasons": [
+    {
+     "code": "schedule_tradeoff",
+     "evidence": "inferred",
+     "text": "G07 is free at this time; no single blocking cause was found."
+    }
+   ],
+   "flight_ids": [
+    "F043A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN198 uses G11 instead of G09",
+   "detail": "Gate time 02 Mar 06:35 UTC to 02 Mar 07:35 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G09 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F049A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN178 uses G10 instead of G04",
+   "detail": "Gate time 02 Mar 06:55 UTC to 02 Mar 07:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G04 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F039A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN112 departs 5 min late",
+   "detail": "HUB-RUH moves from 02 Mar 07:45 UTC to 02 Mar 07:50 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-01 arrives from F001A exactly 55 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F006A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN124 departs 145 min late",
+   "detail": "HUB-KWI moves from 02 Mar 08:05 UTC to 02 Mar 10:30 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-04 arrives from F010B exactly 55 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is released by F010B then."
+    }
+   ],
+   "flight_ids": [
+    "F012A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN136 departs 150 min late",
+   "detail": "HUB-RUH moves from 02 Mar 08:10 UTC to 02 Mar 10:40 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-06 arrives from F016B exactly 60 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F018A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN136 uses G07 instead of G05",
+   "detail": "Gate time 02 Mar 10:00 UTC to 02 Mar 10:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G05 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F018A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN162 uses G01 instead of G03",
+   "detail": "Gate time 02 Mar 08:00 UTC to 02 Mar 08:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G03 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F031A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN113 departs 5 min late",
+   "detail": "RUH-HUB moves from 02 Mar 09:50 UTC to 02 Mar 09:55 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F006A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F006B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN187 uses G11 instead of G03",
+   "detail": "Gate time 02 Mar 12:35 UTC to 02 Mar 12:55 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G03 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F043B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN175 departs 90 min late",
+   "detail": "BOM-HUB moves from 02 Mar 10:10 UTC to 02 Mar 11:40 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 90 min."
+    }
+   ],
+   "flight_ids": [
+    "F037B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN125 departs 140 min late",
+   "detail": "KWI-HUB moves from 02 Mar 10:15 UTC to 02 Mar 12:35 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 140 min."
+    }
+   ],
+   "flight_ids": [
+    "F012B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN137 departs 145 min late",
+   "detail": "RUH-HUB moves from 02 Mar 10:30 UTC to 02 Mar 12:55 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 115 min."
+    },
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F018A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F018B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN137 uses G01 instead of G05",
+   "detail": "Gate time 02 Mar 14:25 UTC to 02 Mar 14:45 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G05 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F018B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN122 departs 30 min late",
+   "detail": "HUB-RUH moves from 02 Mar 10:40 UTC to 02 Mar 11:10 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-02 arrives from F002B exactly 55 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F011A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN134 departs 210 min late",
+   "detail": "HUB-DXB moves from 02 Mar 10:40 UTC to 02 Mar 14:10 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-07 arrives from F020B exactly 60 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F017A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN134 uses G07 instead of G04",
+   "detail": "Gate time 02 Mar 13:30 UTC to 02 Mar 14:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G04 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F017A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN145 uses G10 instead of G08",
+   "detail": "Gate time 02 Mar 14:10 UTC to 02 Mar 14:30 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G08 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F022B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN151 departs 120 min late",
+   "detail": "CAI-HUB moves from 02 Mar 11:15 UTC to 02 Mar 13:15 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 120 min."
+    }
+   ],
+   "flight_ids": [
+    "F025B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN151 uses G01 instead of G02",
+   "detail": "Gate time 02 Mar 16:35 UTC to 02 Mar 16:55 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is occupied by F004A."
+    }
+   ],
+   "flight_ids": [
+    "F025B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN106 departs 50 min late",
+   "detail": "HUB-KWI moves from 02 Mar 11:30 UTC to 02 Mar 12:20 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-01 arrives from F006B exactly 55 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F003A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN179 departs 125 min late",
+   "detail": "BOM-HUB moves from 02 Mar 12:15 UTC to 02 Mar 14:20 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 125 min."
+    }
+   ],
+   "flight_ids": [
+    "F039B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN192 departs 95 min late",
+   "detail": "HUB-CDG moves from 02 Mar 12:20 UTC to 02 Mar 13:55 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-17 arrives from F045A exactly 90 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G11 is released by F043B then."
+    }
+   ],
+   "flight_ids": [
+    "F046A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN126 departs 140 min late",
+   "detail": "HUB-BAH moves from 02 Mar 12:35 UTC to 02 Mar 14:55 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-04 arrives from F012B exactly 55 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is released by F012B then."
+    }
+   ],
+   "flight_ids": [
+    "F013A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN114 departs 175 min late",
+   "detail": "HUB-RUH moves from 02 Mar 12:45 UTC to 02 Mar 15:40 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-02 arrives from F011B exactly 55 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is released by F011B then."
+    }
+   ],
+   "flight_ids": [
+    "F007A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN135 departs 200 min late",
+   "detail": "DXB-HUB moves from 02 Mar 12:45 UTC to 02 Mar 16:05 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 85 min."
+    },
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F017A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F017B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN123 departs 20 min late",
+   "detail": "RUH-HUB moves from 02 Mar 12:55 UTC to 02 Mar 13:15 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F011A plus the 35 min turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is released by F018B then."
+    }
+   ],
+   "flight_ids": [
+    "F011B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN138 departs 190 min late",
+   "detail": "HUB-KHI moves from 02 Mar 13:00 UTC to 02 Mar 16:10 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-18 arrives from F037B exactly 60 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G11 is released by F037B then."
+    }
+   ],
+   "flight_ids": [
+    "F019A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN138 uses G11 instead of G06",
+   "detail": "Gate time 02 Mar 15:30 UTC to 02 Mar 16:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G06 does not accept A330."
+    },
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G06 is occupied by F041B."
+    }
+   ],
+   "flight_ids": [
+    "F019A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN107 departs 50 min late",
+   "detail": "KWI-HUB moves from 02 Mar 13:30 UTC to 02 Mar 14:20 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F003A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F003B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN188 uses G10 instead of G09",
+   "detail": "Gate time 02 Mar 13:25 UTC to 02 Mar 14:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_closed",
+     "evidence": "observed",
+     "text": "G09 is closed during the operation."
+    }
+   ],
+   "flight_ids": [
+    "F044A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN127 departs 140 min late",
+   "detail": "BAH-HUB moves from 02 Mar 14:15 UTC to 02 Mar 16:35 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F013A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F013B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN142 departs 50 min late",
+   "detail": "HUB-AMM moves from 02 Mar 14:20 UTC to 02 Mar 15:10 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-16 arrives from F022B exactly 60 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F021A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN142 uses G07 instead of G02",
+   "detail": "Gate time 02 Mar 14:30 UTC to 02 Mar 15:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G02 does not accept A321."
+    },
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is occupied by F013A."
+    }
+   ],
+   "flight_ids": [
+    "F021A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN115 departs 160 min late",
+   "detail": "RUH-HUB moves from 02 Mar 15:05 UTC to 02 Mar 17:45 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F007A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F007B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN176 departs 105 min late",
+   "detail": "HUB-CAI moves from 02 Mar 15:25 UTC to 02 Mar 17:10 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-05 arrives from F028B exactly 65 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G12 is released by F028B then."
+    }
+   ],
+   "flight_ids": [
+    "F038A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN152 departs 45 min late",
+   "detail": "HUB-DXB moves from 02 Mar 16:00 UTC to 02 Mar 16:45 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-15 arrives from F041B exactly 60 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F026A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN139 departs 190 min late",
+   "detail": "KHI-HUB moves from 02 Mar 16:15 UTC to 02 Mar 19:25 UTC.",
+   "reasons": [
+    {
+     "code": "initial_delay",
+     "evidence": "observed",
+     "text": "The scenario prevents departure for 105 min."
+    },
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F019A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F019B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN139 uses G09 instead of G01",
+   "detail": "Gate time 02 Mar 21:55 UTC to 02 Mar 22:15 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G01 does not accept A330."
+    }
+   ],
+   "flight_ids": [
+    "F019B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN128 departs 135 min late",
+   "detail": "HUB-BAH moves from 02 Mar 16:20 UTC to 02 Mar 18:35 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-04 arrives from F013B exactly 55 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F014A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN108 departs 10 min late",
+   "detail": "HUB-KWI moves from 02 Mar 16:30 UTC to 02 Mar 16:40 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-01 arrives from F003B exactly 55 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F004A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN180 departs 60 min late",
+   "detail": "HUB-NBO moves from 02 Mar 16:50 UTC to 02 Mar 17:50 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-19 arrives from F048B exactly 65 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G10 is released by F048B then."
+    }
+   ],
+   "flight_ids": [
+    "F040A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN180 uses G10 instead of G05",
+   "detail": "Gate time 02 Mar 17:05 UTC to 02 Mar 17:50 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G05 does not accept A330."
+    }
+   ],
+   "flight_ids": [
+    "F040A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN158 departs 15 min late",
+   "detail": "HUB-AMM moves from 02 Mar 17:20 UTC to 02 Mar 17:35 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-10 arrives from F025B exactly 60 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F029A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN184 departs 55 min late",
+   "detail": "HUB-CAI moves from 02 Mar 17:25 UTC to 02 Mar 18:20 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-07 arrives from F017B exactly 65 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F042A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN143 departs 50 min late",
+   "detail": "AMM-HUB moves from 02 Mar 17:50 UTC to 02 Mar 18:40 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F021A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F021B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN116 departs 130 min late",
+   "detail": "HUB-BAH moves from 02 Mar 18:00 UTC to 02 Mar 20:10 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-02 arrives from F007B exactly 55 min earlier, the minimum turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F008A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN153 departs 30 min late",
+   "detail": "DXB-HUB moves from 02 Mar 18:10 UTC to 02 Mar 18:40 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F026A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F026B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN153 uses G03 instead of G02",
+   "detail": "Gate time 02 Mar 19:50 UTC to 02 Mar 20:10 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G02 does not accept A321."
+    },
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is occupied by F008A."
+    }
+   ],
+   "flight_ids": [
+    "F026B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN129 departs 120 min late",
+   "detail": "BAH-HUB moves from 02 Mar 18:15 UTC to 02 Mar 20:15 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F014A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F014B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN129 uses G02 instead of G01",
+   "detail": "Gate time 02 Mar 21:20 UTC to 02 Mar 21:40 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is occupied by F009A."
+    }
+   ],
+   "flight_ids": [
+    "F014B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN109 departs 10 min late",
+   "detail": "KWI-HUB moves from 02 Mar 18:30 UTC to 02 Mar 18:40 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F004A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F004B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN109 uses G06 instead of G02",
+   "detail": "Gate time 02 Mar 20:05 UTC to 02 Mar 20:25 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G02 is occupied by F008A."
+    }
+   ],
+   "flight_ids": [
+    "F004B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN117 departs 125 min late",
+   "detail": "BAH-HUB moves from 02 Mar 19:45 UTC to 02 Mar 21:50 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F008A plus the 35 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F008B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN177 departs 90 min late",
+   "detail": "CAI-HUB moves from 02 Mar 19:50 UTC to 02 Mar 21:20 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F038A plus the 50 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F038B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN148 departs 30 min late",
+   "detail": "HUB-RUH moves from 02 Mar 20:20 UTC to 02 Mar 20:50 UTC.",
+   "reasons": [
+    {
+     "code": "previous_rotation",
+     "evidence": "observed",
+     "text": "SYN-15 arrives from F026B exactly 60 min earlier, the minimum turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G03 is released by F026B then."
+    }
+   ],
+   "flight_ids": [
+    "F024A"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN148 uses G03 instead of G01",
+   "detail": "Gate time 02 Mar 20:10 UTC to 02 Mar 20:50 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G01 does not accept A321."
+    },
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is occupied by F005A."
+    }
+   ],
+   "flight_ids": [
+    "F024A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN193 departs 85 min late",
+   "detail": "CDG-HUB moves from 02 Mar 20:30 UTC to 02 Mar 21:55 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F046A plus the 75 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F046B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN154 departs 85 min late",
+   "detail": "HUB-CAI moves from 02 Mar 20:35 UTC to 02 Mar 22:00 UTC.",
+   "reasons": [
+    {
+     "code": "aircraft_release",
+     "evidence": "observed",
+     "text": "SYN-08 returns to service at 02 Mar 21:00 UTC and needs 60 min of preparation."
+    }
+   ],
+   "flight_ids": [
+    "F027A"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN159 departs 10 min late",
+   "detail": "AMM-HUB moves from 02 Mar 20:55 UTC to 02 Mar 21:05 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F029A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F029B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN185 departs 40 min late",
+   "detail": "CAI-HUB moves from 02 Mar 21:50 UTC to 02 Mar 22:30 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F042A plus the 50 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F042B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN149 departs 15 min late",
+   "detail": "RUH-HUB moves from 02 Mar 22:50 UTC to 02 Mar 23:05 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F024A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F024B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN149 uses G04 instead of G01",
+   "detail": "Gate time 03 Mar 00:35 UTC to 03 Mar 00:55 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G01 does not accept A321."
+    },
+    {
+     "code": "planned_gate_occupied",
+     "evidence": "observed",
+     "text": "G01 is occupied by F005B."
+    }
+   ],
+   "flight_ids": [
+    "F024B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN181 departs 60 min late",
+   "detail": "NBO-HUB moves from 02 Mar 22:50 UTC to 02 Mar 23:50 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F040A plus the 50 min turnaround."
+    },
+    {
+     "code": "gate_occupied",
+     "evidence": "observed",
+     "text": "G11 is released by F046B then."
+    }
+   ],
+   "flight_ids": [
+    "F040B"
+   ]
+  },
+  {
+   "category": "gate",
+   "title": "SYN181 uses G11 instead of G05",
+   "detail": "Gate time 03 Mar 05:00 UTC to 03 Mar 05:20 UTC.",
+   "reasons": [
+    {
+     "code": "planned_gate_incompatible",
+     "evidence": "observed",
+     "text": "G05 does not accept A330."
+    }
+   ],
+   "flight_ids": [
+    "F040B"
+   ]
+  },
+  {
+   "category": "delay",
+   "title": "SYN155 departs 85 min late",
+   "detail": "CAI-HUB moves from 03 Mar 00:40 UTC to 03 Mar 02:05 UTC.",
+   "reasons": [
+    {
+     "code": "outbound_leg",
+     "evidence": "observed",
+     "text": "Departure is exactly the arrival of F027A plus the 45 min turnaround."
+    }
+   ],
+   "flight_ids": [
+    "F027B"
+   ]
+  },
+  {
+   "category": "improvement",
+   "title": "Operated flights: better than the baseline",
+   "detail": "Baseline 90 flights, optimized 92 flights (2.2% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Cancelled flights: better than the baseline",
+   "detail": "Baseline 6 flights, optimized 4 flights (33.3% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Passengers on cancelled flights: better than the baseline",
+   "detail": "Baseline 1,102 passengers, optimized 767 passengers (30.4% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "tradeoff",
+   "title": "On-time departure rate: worse than the baseline",
+   "detail": "Baseline 57.8%, optimized 55.4% (4.1% worse).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "tradeoff",
+   "title": "Average departure delay: worse than the baseline",
+   "detail": "Baseline 46 min, optimized 46.8 min (1.8% worse).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "tradeoff",
+   "title": "Median departure delay: worse than the baseline",
+   "detail": "Baseline 0 min, optimized 7.5 min.",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Maximum departure delay: better than the baseline",
+   "detail": "Baseline 225 min, optimized 210 min (6.7% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "tradeoff",
+   "title": "Total delay: worse than the baseline",
+   "detail": "Baseline 4,140 min, optimized 4,310 min (4.1% worse).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Passenger-weighted delay: better than the baseline",
+   "detail": "Baseline 640,495 passenger-min, optimized 581,355 passenger-min (9.2% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Aircraft reassignments: better than the baseline",
+   "detail": "Baseline 25 rotations, optimized 23 rotations (8.0% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Gate reassignments: better than the baseline",
+   "detail": "Baseline 29 flights, optimized 22 flights (24.1% better).",
+   "reasons": [],
+   "flight_ids": []
+  },
+  {
+   "category": "improvement",
+   "title": "Operational cost: better than the baseline",
+   "detail": "Baseline 44,356.9 cost units, optimized 29,783.1 cost units (32.9% better).",
+   "reasons": [],
+   "flight_ids": []
+  }
+ ],
+ "changes": [
+  {
+   "flight_id": "F015A",
+   "route": "RUH-HUB",
+   "passengers": 137,
+   "cancelled": false,
+   "delay_min": 105,
+   "planned_aircraft": "SYN-05",
+   "assigned_aircraft": "SYN-05",
+   "planned_gate": "G02",
+   "assigned_gate": "G03"
+  },
+  {
+   "flight_id": "F045A",
+   "route": "SIN-HUB",
+   "passengers": 227,
+   "cancelled": false,
+   "delay_min": 95,
+   "planned_aircraft": "SYN-17",
+   "assigned_aircraft": "SYN-17",
+   "planned_gate": "G10",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F001A",
+   "route": "BAH-HUB",
+   "passengers": 103,
+   "cancelled": false,
+   "delay_min": 95,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F037A",
+   "route": "HUB-BOM",
+   "passengers": 205,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-13",
+   "assigned_aircraft": "SYN-18",
+   "planned_gate": "G11",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F016A",
+   "route": "HUB-RUH",
+   "passengers": 129,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-05",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G03",
+   "assigned_gate": "G03"
+  },
+  {
+   "flight_id": "F010A",
+   "route": "HUB-RUH",
+   "passengers": 108,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-03",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F043A",
+   "route": "HUB-AMM",
+   "passengers": 145,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-16",
+   "assigned_aircraft": "SYN-13",
+   "planned_gate": "G07",
+   "assigned_gate": "G09"
+  },
+  {
+   "flight_id": "F022A",
+   "route": "HUB-BOM",
+   "passengers": 156,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-16",
+   "planned_gate": "G08",
+   "assigned_gate": "G08"
+  },
+  {
+   "flight_id": "F002A",
+   "route": "HUB-RUH",
+   "passengers": 107,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F025A",
+   "route": "HUB-CAI",
+   "passengers": 151,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-09",
+   "assigned_aircraft": "SYN-10",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F047A",
+   "route": "HUB-CDG",
+   "passengers": 252,
+   "cancelled": true,
+   "delay_min": null,
+   "planned_aircraft": "SYN-18",
+   "assigned_aircraft": null,
+   "planned_gate": "G12",
+   "assigned_gate": null
+  },
+  {
+   "flight_id": "F034A",
+   "route": "HUB-NBO",
+   "passengers": 139,
+   "cancelled": true,
+   "delay_min": null,
+   "planned_aircraft": "SYN-12",
+   "assigned_aircraft": null,
+   "planned_gate": "G07",
+   "assigned_gate": null
+  },
+  {
+   "flight_id": "F049A",
+   "route": "HUB-IST",
+   "passengers": 197,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-20",
+   "assigned_aircraft": "SYN-20",
+   "planned_gate": "G09",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F039A",
+   "route": "HUB-BOM",
+   "passengers": 193,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-14",
+   "assigned_aircraft": "SYN-12",
+   "planned_gate": "G04",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F006A",
+   "route": "HUB-RUH",
+   "passengers": 94,
+   "cancelled": false,
+   "delay_min": 5,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F010B",
+   "route": "RUH-HUB",
+   "passengers": 90,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-03",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F012A",
+   "route": "HUB-KWI",
+   "passengers": 107,
+   "cancelled": false,
+   "delay_min": 145,
+   "planned_aircraft": "SYN-04",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F016B",
+   "route": "RUH-HUB",
+   "passengers": 130,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-05",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F018A",
+   "route": "HUB-RUH",
+   "passengers": 117,
+   "cancelled": false,
+   "delay_min": 150,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G05",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F028A",
+   "route": "HUB-CAI",
+   "passengers": 148,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-10",
+   "assigned_aircraft": "SYN-05",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F031A",
+   "route": "HUB-CAI",
+   "passengers": 139,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-11",
+   "assigned_aircraft": "SYN-11",
+   "planned_gate": "G03",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F002B",
+   "route": "RUH-HUB",
+   "passengers": 79,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F006B",
+   "route": "RUH-HUB",
+   "passengers": 76,
+   "cancelled": false,
+   "delay_min": 5,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F043B",
+   "route": "AMM-HUB",
+   "passengers": 175,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-16",
+   "assigned_aircraft": "SYN-13",
+   "planned_gate": "G03",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F037B",
+   "route": "BOM-HUB",
+   "passengers": 194,
+   "cancelled": false,
+   "delay_min": 90,
+   "planned_aircraft": "SYN-13",
+   "assigned_aircraft": "SYN-18",
+   "planned_gate": "G11",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F012B",
+   "route": "KWI-HUB",
+   "passengers": 93,
+   "cancelled": false,
+   "delay_min": 140,
+   "planned_aircraft": "SYN-04",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F018B",
+   "route": "RUH-HUB",
+   "passengers": 157,
+   "cancelled": false,
+   "delay_min": 145,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G05",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F011A",
+   "route": "HUB-RUH",
+   "passengers": 82,
+   "cancelled": false,
+   "delay_min": 30,
+   "planned_aircraft": "SYN-03",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F017A",
+   "route": "HUB-DXB",
+   "passengers": 160,
+   "cancelled": false,
+   "delay_min": 210,
+   "planned_aircraft": "SYN-05",
+   "assigned_aircraft": "SYN-07",
+   "planned_gate": "G04",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F022B",
+   "route": "BOM-HUB",
+   "passengers": 139,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-16",
+   "planned_gate": "G08",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F025B",
+   "route": "CAI-HUB",
+   "passengers": 148,
+   "cancelled": false,
+   "delay_min": 120,
+   "planned_aircraft": "SYN-09",
+   "assigned_aircraft": "SYN-10",
+   "planned_gate": "G02",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F003A",
+   "route": "HUB-KWI",
+   "passengers": 101,
+   "cancelled": false,
+   "delay_min": 50,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F039B",
+   "route": "BOM-HUB",
+   "passengers": 156,
+   "cancelled": false,
+   "delay_min": 125,
+   "planned_aircraft": "SYN-14",
+   "assigned_aircraft": "SYN-12",
+   "planned_gate": "G04",
+   "assigned_gate": "G04"
+  },
+  {
+   "flight_id": "F046A",
+   "route": "HUB-CDG",
+   "passengers": 286,
+   "cancelled": false,
+   "delay_min": 95,
+   "planned_aircraft": "SYN-17",
+   "assigned_aircraft": "SYN-17",
+   "planned_gate": "G11",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F013A",
+   "route": "HUB-BAH",
+   "passengers": 102,
+   "cancelled": false,
+   "delay_min": 140,
+   "planned_aircraft": "SYN-04",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F007A",
+   "route": "HUB-RUH",
+   "passengers": 115,
+   "cancelled": false,
+   "delay_min": 175,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F017B",
+   "route": "DXB-HUB",
+   "passengers": 153,
+   "cancelled": false,
+   "delay_min": 200,
+   "planned_aircraft": "SYN-05",
+   "assigned_aircraft": "SYN-07",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F028B",
+   "route": "CAI-HUB",
+   "passengers": 113,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-10",
+   "assigned_aircraft": "SYN-05",
+   "planned_gate": "G12",
+   "assigned_gate": "G12"
+  },
+  {
+   "flight_id": "F011B",
+   "route": "RUH-HUB",
+   "passengers": 74,
+   "cancelled": false,
+   "delay_min": 20,
+   "planned_aircraft": "SYN-03",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F019A",
+   "route": "HUB-KHI",
+   "passengers": 143,
+   "cancelled": false,
+   "delay_min": 190,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-18",
+   "planned_gate": "G06",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F003B",
+   "route": "KWI-HUB",
+   "passengers": 108,
+   "cancelled": false,
+   "delay_min": 50,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F034B",
+   "route": "NBO-HUB",
+   "passengers": 179,
+   "cancelled": true,
+   "delay_min": null,
+   "planned_aircraft": "SYN-12",
+   "assigned_aircraft": null,
+   "planned_gate": "G07",
+   "assigned_gate": null
+  },
+  {
+   "flight_id": "F044A",
+   "route": "HUB-ATH",
+   "passengers": 151,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-16",
+   "assigned_aircraft": "SYN-13",
+   "planned_gate": "G09",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F013B",
+   "route": "BAH-HUB",
+   "passengers": 94,
+   "cancelled": false,
+   "delay_min": 140,
+   "planned_aircraft": "SYN-04",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F021A",
+   "route": "HUB-AMM",
+   "passengers": 172,
+   "cancelled": false,
+   "delay_min": 50,
+   "planned_aircraft": "SYN-07",
+   "assigned_aircraft": "SYN-16",
+   "planned_gate": "G02",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F007B",
+   "route": "RUH-HUB",
+   "passengers": 88,
+   "cancelled": false,
+   "delay_min": 160,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F047B",
+   "route": "CDG-HUB",
+   "passengers": 197,
+   "cancelled": true,
+   "delay_min": null,
+   "planned_aircraft": "SYN-18",
+   "assigned_aircraft": null,
+   "planned_gate": "G12",
+   "assigned_gate": null
+  },
+  {
+   "flight_id": "F038A",
+   "route": "HUB-CAI",
+   "passengers": 176,
+   "cancelled": false,
+   "delay_min": 105,
+   "planned_aircraft": "SYN-13",
+   "assigned_aircraft": "SYN-05",
+   "planned_gate": "G12",
+   "assigned_gate": "G12"
+  },
+  {
+   "flight_id": "F023A",
+   "route": "HUB-DXB",
+   "passengers": 168,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G09",
+   "assigned_gate": "G09"
+  },
+  {
+   "flight_id": "F026A",
+   "route": "HUB-DXB",
+   "passengers": 114,
+   "cancelled": false,
+   "delay_min": 45,
+   "planned_aircraft": "SYN-09",
+   "assigned_aircraft": "SYN-15",
+   "planned_gate": "G10",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F019B",
+   "route": "KHI-HUB",
+   "passengers": 121,
+   "cancelled": false,
+   "delay_min": 190,
+   "planned_aircraft": "SYN-06",
+   "assigned_aircraft": "SYN-18",
+   "planned_gate": "G01",
+   "assigned_gate": "G09"
+  },
+  {
+   "flight_id": "F014A",
+   "route": "HUB-BAH",
+   "passengers": 101,
+   "cancelled": false,
+   "delay_min": 135,
+   "planned_aircraft": "SYN-04",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F004A",
+   "route": "HUB-KWI",
+   "passengers": 97,
+   "cancelled": false,
+   "delay_min": 10,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F040A",
+   "route": "HUB-NBO",
+   "passengers": 145,
+   "cancelled": false,
+   "delay_min": 60,
+   "planned_aircraft": "SYN-14",
+   "assigned_aircraft": "SYN-19",
+   "planned_gate": "G05",
+   "assigned_gate": "G10"
+  },
+  {
+   "flight_id": "F029A",
+   "route": "HUB-AMM",
+   "passengers": 160,
+   "cancelled": false,
+   "delay_min": 15,
+   "planned_aircraft": "SYN-10",
+   "assigned_aircraft": "SYN-10",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F042A",
+   "route": "HUB-CAI",
+   "passengers": 174,
+   "cancelled": false,
+   "delay_min": 55,
+   "planned_aircraft": "SYN-15",
+   "assigned_aircraft": "SYN-07",
+   "planned_gate": "G08",
+   "assigned_gate": "G08"
+  },
+  {
+   "flight_id": "F023B",
+   "route": "DXB-HUB",
+   "passengers": 140,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-06",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F021B",
+   "route": "AMM-HUB",
+   "passengers": 168,
+   "cancelled": false,
+   "delay_min": 50,
+   "planned_aircraft": "SYN-07",
+   "assigned_aircraft": "SYN-16",
+   "planned_gate": "G07",
+   "assigned_gate": "G07"
+  },
+  {
+   "flight_id": "F008A",
+   "route": "HUB-BAH",
+   "passengers": 82,
+   "cancelled": false,
+   "delay_min": 130,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F026B",
+   "route": "DXB-HUB",
+   "passengers": 142,
+   "cancelled": false,
+   "delay_min": 30,
+   "planned_aircraft": "SYN-09",
+   "assigned_aircraft": "SYN-15",
+   "planned_gate": "G02",
+   "assigned_gate": "G03"
+  },
+  {
+   "flight_id": "F014B",
+   "route": "BAH-HUB",
+   "passengers": 97,
+   "cancelled": false,
+   "delay_min": 120,
+   "planned_aircraft": "SYN-04",
+   "assigned_aircraft": "SYN-04",
+   "planned_gate": "G01",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F004B",
+   "route": "KWI-HUB",
+   "passengers": 77,
+   "cancelled": false,
+   "delay_min": 10,
+   "planned_aircraft": "SYN-01",
+   "assigned_aircraft": "SYN-01",
+   "planned_gate": "G02",
+   "assigned_gate": "G06"
+  },
+  {
+   "flight_id": "F044B",
+   "route": "ATH-HUB",
+   "passengers": 198,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-16",
+   "assigned_aircraft": "SYN-13",
+   "planned_gate": "G09",
+   "assigned_gate": "G09"
+  },
+  {
+   "flight_id": "F008B",
+   "route": "BAH-HUB",
+   "passengers": 79,
+   "cancelled": false,
+   "delay_min": 125,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-02",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F038B",
+   "route": "CAI-HUB",
+   "passengers": 160,
+   "cancelled": false,
+   "delay_min": 90,
+   "planned_aircraft": "SYN-13",
+   "assigned_aircraft": "SYN-05",
+   "planned_gate": "G12",
+   "assigned_gate": "G12"
+  },
+  {
+   "flight_id": "F024A",
+   "route": "HUB-RUH",
+   "passengers": 122,
+   "cancelled": false,
+   "delay_min": 30,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-15",
+   "planned_gate": "G01",
+   "assigned_gate": "G03"
+  },
+  {
+   "flight_id": "F046B",
+   "route": "CDG-HUB",
+   "passengers": 216,
+   "cancelled": false,
+   "delay_min": 85,
+   "planned_aircraft": "SYN-17",
+   "assigned_aircraft": "SYN-17",
+   "planned_gate": "G11",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F027A",
+   "route": "HUB-CAI",
+   "passengers": 118,
+   "cancelled": false,
+   "delay_min": 85,
+   "planned_aircraft": "SYN-09",
+   "assigned_aircraft": "SYN-08",
+   "planned_gate": "G11",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F029B",
+   "route": "AMM-HUB",
+   "passengers": 116,
+   "cancelled": false,
+   "delay_min": 10,
+   "planned_aircraft": "SYN-10",
+   "assigned_aircraft": "SYN-10",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F042B",
+   "route": "CAI-HUB",
+   "passengers": 147,
+   "cancelled": false,
+   "delay_min": 40,
+   "planned_aircraft": "SYN-15",
+   "assigned_aircraft": "SYN-07",
+   "planned_gate": "G08",
+   "assigned_gate": "G08"
+  },
+  {
+   "flight_id": "F009A",
+   "route": "HUB-DXB",
+   "passengers": 92,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-09",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  },
+  {
+   "flight_id": "F024B",
+   "route": "RUH-HUB",
+   "passengers": 165,
+   "cancelled": false,
+   "delay_min": 15,
+   "planned_aircraft": "SYN-08",
+   "assigned_aircraft": "SYN-15",
+   "planned_gate": "G01",
+   "assigned_gate": "G04"
+  },
+  {
+   "flight_id": "F040B",
+   "route": "NBO-HUB",
+   "passengers": 200,
+   "cancelled": false,
+   "delay_min": 60,
+   "planned_aircraft": "SYN-14",
+   "assigned_aircraft": "SYN-19",
+   "planned_gate": "G05",
+   "assigned_gate": "G11"
+  },
+  {
+   "flight_id": "F009B",
+   "route": "DXB-HUB",
+   "passengers": 109,
+   "cancelled": false,
+   "delay_min": 0,
+   "planned_aircraft": "SYN-02",
+   "assigned_aircraft": "SYN-09",
+   "planned_gate": "G02",
+   "assigned_gate": "G02"
+  },
+  {
+   "flight_id": "F027B",
+   "route": "CAI-HUB",
+   "passengers": 148,
+   "cancelled": false,
+   "delay_min": 85,
+   "planned_aircraft": "SYN-09",
+   "assigned_aircraft": "SYN-08",
+   "planned_gate": "G01",
+   "assigned_gate": "G01"
+  }
+ ]
+}

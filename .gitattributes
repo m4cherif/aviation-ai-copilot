@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.parquet binary
+*.png binary
+# Copied verbatim from another repository; the recorded checksums must stay valid.
+data/samples/optimization/results.json -text
+data/samples/optimization/results.csv -text
